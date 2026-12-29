@@ -13,6 +13,10 @@ We develop a model in which costly voting in a large two-party election is a seq
 <p style="text-align: right">
 <h3>Working papers</h3>
 </p>
+<b>Models Seeing Red: Causal Evaluation of Model Capabilities Using Label Randomization with an Application to VLMs</b><br>
+[latest draft December 2026](https://arxiv.org/abs/2612.21601) <br>
+This paper documents a novel error pattern in some modern vision-language models (OpenAI GPT-6 Sol and DeepSeek V4.1 Flash): they systematically misidentify negative numbers in a spreadsheet as red regardless of actual color (38 times as often as positive numbers), predominantly when no actual red numbers are present. The pattern even extends to settings with no spreadsheet cues, such as a paragraph of text, though to a lesser degree. Other models (Anthropic Sonnet 5.5 and Google Gemini 3.8 Flash) did not make similar errors in the most recent round of testing, though previous versions of these models did. Building from this example, we propose a model evaluation method adapted from the treatment effect literature: synthetic randomization of outcomes (labels) can reveal when a model is relying on correlates to predict a specific outcome, and placebo testing (e.g. with no red numbers) can overcome interdependence of model predictions within a test sample. Unlike existing methods that use real-world examples for testing, which may contain unknown correlation between features, we provide a generalizable causal framework for evaluating a model's performance on a specific capability. 
+
 
 <b>Confirmation Bias as Rational Mistrust</b> (with [Gabriel Martinez](https://gabriel-martinez-roa.github.io/))<br>
 (previously titled "Optimal Echo Chambers") <br>
